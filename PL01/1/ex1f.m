@@ -1,0 +1,1 @@
+plot(x, sin(4*pi*x))
